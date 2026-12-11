@@ -1,0 +1,15 @@
+sequenceDiagram
+    participant Elder as Пожилой человек
+    participant TG as Telegram
+    participant API as Backend
+    participant DB as База данных
+    participant Worker as Планировщик
+    Worker->>API: Наступило время проверки
+    API->>DB: Создать запись проверки
+    API->>TG: Отправить сообщение с кнопкой
+    TG->>Elder: Показать запрос
+    Elder->>TG: Нажать «Всё хорошо»
+    TG->>API: Callback с идентификатором проверки
+    API->>DB: Сохранить ответ и время реакции
+    API->>TG: Ответ получен
+    TG->>Elder: Показать подтверждение
