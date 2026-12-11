@@ -1,0 +1,19 @@
+sequenceDiagram
+    participant Worker as Обработчик
+    participant DB as База данных
+    participant TG as Telegram
+    participant VK as VK
+    participant C1 as Контакт 1
+    participant C2 as Контакт 2
+    Worker->>DB: Нет подтверждения к сроку?
+    DB-->>Worker: Проверка всё ещё открыта
+    Worker->>TG: Повторное напоминание
+    Worker->>DB: Проверить по истечении ожидания
+    DB-->>Worker: Ответ по-прежнему отсутствует
+    Worker->>TG: Уведомить контакт 1
+    TG-->>Worker: Ошибка отправки
+    Worker->>VK: Резервное сообщение
+    VK->>C1: Показать сообщение
+    Worker->>DB: Проверить реакцию контакта 1
+    Worker->>TG: Уведомить контакт 2
+    TG->>C2: Показать сообщение

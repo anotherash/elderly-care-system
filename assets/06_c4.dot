@@ -1,0 +1,28 @@
+digraph C4 {
+	bgcolor=white dpi=175 fontcolor="#18223a" fontname="DejaVu Sans" fontsize=18 label="Рисунок 6 — C4: контейнеры и внешние системы (упрощённо)" labelloc=t nodesep=.55 pad=.30 rankdir=LR ranksep=.85 splines=spline
+	node [color="#718096" fillcolor="#F1F5F9" fontname="DejaVu Sans" fontsize=11 margin="0.22,0.16" shape=box style="rounded,filled"]
+	edge [arrowsize=.70 color="#66788F" fontname="DejaVu Sans" fontsize=10]
+	people [label="Пользователи
+(пожилые и доверенные лица)" fillcolor="#EDF9F3"]
+	tg [label="Telegram Bot API
+(внешняя система)" fillcolor="#FFF8E6"]
+	vk [label="VK API
+(резервный канал)" fillcolor="#FFF8E6"]
+	subgraph cluster_self {
+		bgcolor="#FBFCFE" color="#94A3B8" fontname="DejaVu Sans" fontsize=13 label="Наша система (один VPS, Docker Compose)" style=rounded
+		api [label="Python backend
+(обработка кнопок, настройки,
+семьи, API статистики)" fillcolor="#E8EFF8"]
+		worker [label="Фоновый обработчик
+(расписания, напоминания,
+эскалация)" fillcolor="#E8EFF8"]
+		db [label="PostgreSQL
+(пользователи, проверки, события)" fillcolor="#ECECFB" shape=cylinder]
+	}
+	people -> tg [label="Сообщения / кнопки"]
+	api -> tg [label="Отправка / события"]
+	api -> vk [label="Резервная отправка"]
+	api -> db [label="Чтение / запись"]
+	worker -> db [label="Очередные проверки"]
+	worker -> api [label="Правила и события"]
+}
