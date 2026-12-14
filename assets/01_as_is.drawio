@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="26.0.0" type="device">
+  <diagram name="AS-IS. Ручная проверка самочувствия" id="01_as_is">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="980" pageHeight="780" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e1" value="AS-IS. Ручная проверка самочувствия" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=DejaVu Sans;fontSize=20;fontStyle=1;fontColor=#182433;" vertex="1" parent="1">
+          <mxGeometry x="25" y="12" width="930" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="s" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#24374a;strokeColor=#24374a;strokeWidth=1.5;fontFamily=DejaVu Sans;fontSize=15;fontColor=#182433;" vertex="1" parent="1">
+          <mxGeometry x="479.0" y="72.0" width="22" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="a" value="Вспомнить о договоренности&lt;br&gt;и позвонить" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#f4f7fb;strokeColor=#24374a;strokeWidth=1.5;fontFamily=DejaVu Sans;fontSize=15;fontColor=#182433;" vertex="1" parent="1">
+          <mxGeometry x="340.0" y="122.5" width="300" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="q" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff5d8;strokeColor=#24374a;strokeWidth=1.5;fontFamily=DejaVu Sans;fontSize=15;fontColor=#182433;" vertex="1" parent="1">
+          <mxGeometry x="385.0" y="215.0" width="210" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="b" value="Уточнить самочувствие&lt;br&gt;в разговоре" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#f4f7fb;strokeColor=#24374a;strokeWidth=1.5;fontFamily=DejaVu Sans;fontSize=15;fontColor=#182433;" vertex="1" parent="1">
+          <mxGeometry x="90.0" y="337.0" width="270" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="c" value="Повторить звонок или&lt;br&gt;обратиться к другому близкому" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#f4f7fb;strokeColor=#24374a;strokeWidth=1.5;fontFamily=DejaVu Sans;fontSize=15;fontColor=#182433;" vertex="1" parent="1">
+          <mxGeometry x="620.0" y="337.0" width="270" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="d" value="Самостоятельно решить,&lt;br&gt;нужны ли действия" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#f4f7fb;strokeColor=#24374a;strokeWidth=1.5;fontFamily=DejaVu Sans;fontSize=15;fontColor=#182433;" vertex="1" parent="1">
+          <mxGeometry x="90.0" y="457.0" width="270" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="e" value="Самостоятельно решить,&lt;br&gt;как продолжать поиск связи" style="rounded=1;arcSize=20;whiteSpace=wrap;html=1;fillColor=#f4f7fb;strokeColor=#24374a;strokeWidth=1.5;fontFamily=DejaVu Sans;fontSize=15;fontColor=#182433;" vertex="1" parent="1">
+          <mxGeometry x="620.0" y="457.0" width="270" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" value="" style="ellipse;html=1;fillColor=#ffffff;strokeColor=#24374a;strokeWidth=1.7;" vertex="1" parent="1">
+          <mxGeometry x="210.0" y="590.0" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="f1_inner" value="" style="ellipse;fillColor=#24374a;strokeColor=#24374a;html=1;movable=0;resizable=0;" vertex="1" parent="1">
+          <mxGeometry x="216.0" y="596.0" width="18.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" value="" style="ellipse;html=1;fillColor=#ffffff;strokeColor=#24374a;strokeWidth=1.7;" vertex="1" parent="1">
+          <mxGeometry x="740.0" y="590.0" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="f2_inner" value="" style="ellipse;fillColor=#24374a;strokeColor=#24374a;html=1;movable=0;resizable=0;" vertex="1" parent="1">
+          <mxGeometry x="746.0" y="596.0" width="18.0" height="18.0" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="s" target="a">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="a" target="q">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="q" target="b">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="225" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="[ответ получен]" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#182433;" vertex="1" parent="1">
+          <mxGeometry x="252.0" y="227" width="136" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="q" target="c">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="755" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="[ответа нет]" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#182433;" vertex="1" parent="1">
+          <mxGeometry x="599.0" y="227" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="b" target="d">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="c" target="e">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="d" target="f1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="e" target="f2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" value="Пример ручного процесса: дальнейшие решения принимает родственник." style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=DejaVu Sans;fontSize=15;fontStyle=0;fontColor=#182433;" vertex="1" parent="1">
+          <mxGeometry x="80" y="681" width="820" height="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
