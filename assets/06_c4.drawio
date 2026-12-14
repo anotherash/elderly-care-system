@@ -1,177 +1,137 @@
 <?xml version='1.0' encoding='utf-8'?>
-<mxfile host="app.diagrams.net" version="26.0.0" type="device">
-  <diagram name="C4. Контейнеры информационной системы" id="06_c4">
-    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="900" math="0" shadow="0" background="#ffffff">
+<mxfile host="app.diagrams.net">
+  <diagram name="06_c4" id="p1">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1420" pageHeight="875">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="e1" value="C4. Контейнеры информационной системы" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=DejaVu Sans;fontSize=20;fontStyle=1;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="25" y="12" width="1400" height="38" as="geometry" />
+        <mxCell id="title" value="C4: контейнеры семейной системы мониторинга" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=19;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="20" y="8" width="1380" height="34" />
         </mxCell>
-        <mxCell id="boundary" value="" style="rounded=0;html=1;fillColor=#f8fafc;strokeColor=#728398;strokeWidth=1.3;dashed=1;verticalAlign=top;align=left;spacing=6;fontSize=14;fontFamily=DejaVu Sans;" vertex="1" parent="1">
-          <mxGeometry x="65" y="335" width="1320" height="480" as="geometry" />
+        <mxCell id="boundary" value="Система семейного мониторинга" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=17;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;rounded=0;dashed=1;fillColor=none;verticalAlign=top;align=left;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="55" y="300" width="1310" height="535" />
         </mxCell>
-        <mxCell id="e2" value="Граница системы дистанционной поддержки" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=DejaVu Sans;fontSize=14;fontStyle=1;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="80" y="775" width="550" height="25" as="geometry" />
+        <mxCell id="person" value="Пользователь [Person]&#10;Близкий / проверяемый" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=16;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#e9f1fb;rounded=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="580" y="60" width="260" height="76" />
         </mxCell>
-        <mxCell id="p1" value="Пожилой пользователь&lt;br&gt;[Person]&lt;br&gt;Подтверждает самочувствие" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#dce7f3;strokeColor=#24374a;strokeWidth=1.5;fontFamily=DejaVu Sans;fontSize=15;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="190.0" y="62.0" width="260" height="86" as="geometry" />
+        <mxCell id="tg" value="Telegram [External System]&#10;Bot API" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=16;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#f0f0f0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="85" y="185" width="275" height="72" />
         </mxCell>
-        <mxCell id="p2" value="Доверенное лицо&lt;br&gt;[Person]&lt;br&gt;Реагирует на уведомления" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#dce7f3;strokeColor=#24374a;strokeWidth=1.5;fontFamily=DejaVu Sans;fontSize=15;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="1000.0" y="62.0" width="260" height="86" as="geometry" />
+        <mxCell id="vk" value="VK [External System]&#10;API сообщества" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=16;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#f0f0f0;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1060" y="185" width="275" height="72" />
         </mxCell>
-        <mxCell id="tg" value="Telegram [External System]&lt;br&gt;Bot API" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#24374a;strokeWidth=1.5;fontFamily=DejaVu Sans;fontSize=15;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="325.0" y="217.5" width="270" height="75" as="geometry" />
+        <mxCell id="web" value="Backend и веб [Container]&#10;Python, FastAPI, Jinja2&#10;API, вход, кабинет, права" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=16;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#e9f1fb;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="180" y="410" width="350" height="128" />
         </mxCell>
-        <mxCell id="vk" value="VK [External System]&lt;br&gt;API сообщений" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#24374a;strokeWidth=1.5;fontFamily=DejaVu Sans;fontSize=15;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="855.0" y="217.5" width="270" height="75" as="geometry" />
+        <mxCell id="worker" value="Worker [Container]&#10;Python&#10;Расписания, отправка, алерты" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=16;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#e9f1fb;rounded=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="890" y="410" width="350" height="128" />
         </mxCell>
-        <mxCell id="be" value="Backend [Container: Python]&lt;br&gt;Принимает события, управляет&lt;br&gt;правами и настройками" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f4f7fb;strokeColor=#24374a;strokeWidth=1.5;fontFamily=DejaVu Sans;fontSize=15;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="187.5" y="430.0" width="365" height="100" as="geometry" />
+        <mxCell id="db" value="PostgreSQL [Container: DB]&#10;Записи, сроки, события, сессии" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=16;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#e9f1fb;shape=cylinder3;boundedLbl=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="535" y="675" width="350" height="110" />
         </mxCell>
-        <mxCell id="wk" value="Фоновый процесс [Container: Python]&lt;br&gt;Расписание, оповещения, метрики" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f4f7fb;strokeColor=#24374a;strokeWidth=1.5;fontFamily=DejaVu Sans;fontSize=15;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="897.5" y="430.0" width="365" height="100" as="geometry" />
-        </mxCell>
-        <mxCell id="db" value="PostgreSQL [Container: Database]&lt;br&gt;Настройки, проверки, случаи, журнал" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e8f0fd;strokeColor=#24374a;strokeWidth=1.5;fontFamily=DejaVu Sans;fontSize=15;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="525.0" y="662.0" width="400" height="96" as="geometry" />
-        </mxCell>
-        <mxCell id="e3" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p1" target="tg">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="c1" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=open;endFill=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="person" target="web">
+          <mxGeometry as="geometry" relative="1">
             <Array as="points">
-              <mxPoint x="320" y="183" />
-              <mxPoint x="460" y="183" />
+              <mxPoint x="710" y="355" />
+              <mxPoint x="355" y="355" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e4" value="запросы и ответы" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="283.0" y="157" width="144" height="22" as="geometry" />
+        <mxCell id="labelc1" value="Кабинет / HTTPS" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=13;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="461.5" y="333" width="117.0" height="22" />
         </mxCell>
-        <mxCell id="e5" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p2" target="tg">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="c2" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=open;endFill=0;exitX=0;exitY=0.5;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="person" target="tg">
+          <mxGeometry as="geometry" relative="1">
             <Array as="points">
-              <mxPoint x="825" y="105" />
-              <mxPoint x="825" y="255" />
+              <mxPoint x="222.5" y="98" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e6" value="основной канал" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="776.0" y="149" width="128" height="22" as="geometry" />
+        <mxCell id="labelc2" value="Сообщения" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=13;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="364.9" y="76" width="70.2" height="22" />
         </mxCell>
-        <mxCell id="e7" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p2" target="vk">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="c3" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="person" target="vk">
+          <mxGeometry as="geometry" relative="1">
             <Array as="points">
-              <mxPoint x="1130" y="183" />
-              <mxPoint x="990" y="183" />
+              <mxPoint x="1197.5" y="98" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e8" value="резервный канал" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="1062.0" y="158" width="136" height="22" as="geometry" />
+        <mxCell id="labelc3" value="Сообщения" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=13;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="974.9" y="76" width="70.2" height="22" />
         </mxCell>
-        <mxCell id="e9" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="p1" target="vk">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="c4" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=open;endFill=0;exitX=0.5;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="tg" target="web">
+          <mxGeometry as="geometry" relative="1">
             <Array as="points">
-              <mxPoint x="630" y="105" />
-              <mxPoint x="630" y="215" />
-              <mxPoint x="855" y="215" />
+              <mxPoint x="222.5" y="280" />
+              <mxPoint x="115" y="280" />
+              <mxPoint x="115" y="474" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e10" value="резервный канал" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="660.0" y="189" width="136" height="22" as="geometry" />
+        <mxCell id="labelc4" value="Callbacks / HTTPS" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=13;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="72.7" y="357" width="132.6" height="22" />
         </mxCell>
-        <mxCell id="e11" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="tg" target="be">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="c5" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=open;endFill=0;exitX=0.5;exitY=1;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="vk" target="web">
+          <mxGeometry as="geometry" relative="1">
             <Array as="points">
-              <mxPoint x="460" y="366" />
-              <mxPoint x="370" y="366" />
+              <mxPoint x="1197.5" y="320" />
+              <mxPoint x="590" y="320" />
+              <mxPoint x="590" y="474" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e12" value="callback / HTTPS" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="283.0" y="337" width="144" height="22" as="geometry" />
+        <mxCell id="labelc5" value="Callbacks / HTTPS" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=13;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="823.7" y="298" width="132.6" height="22" />
         </mxCell>
-        <mxCell id="e13" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="vk" target="be">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="c6" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=open;endFill=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="worker" target="tg">
+          <mxGeometry as="geometry" relative="1">
             <Array as="points">
-              <mxPoint x="990" y="372" />
-              <mxPoint x="660" y="372" />
-              <mxPoint x="660" y="480" />
+              <mxPoint x="810" y="474" />
+              <mxPoint x="810" y="279" />
+              <mxPoint x="405" y="279" />
+              <mxPoint x="405" y="221" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e14" value="callback / HTTPS" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="708.0" y="344" width="144" height="22" as="geometry" />
+        <mxCell id="labelc6" value="Bot API / HTTPS" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=13;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="551.5" y="256" width="117.0" height="22" />
         </mxCell>
-        <mxCell id="e15" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="wk" target="tg">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="c7" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=open;endFill=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="worker" target="vk">
+          <mxGeometry as="geometry" relative="1">
             <Array as="points">
-              <mxPoint x="1080" y="395" />
-              <mxPoint x="735" y="395" />
-              <mxPoint x="735" y="255" />
+              <mxPoint x="1065" y="370" />
+              <mxPoint x="1290" y="370" />
+              <mxPoint x="1290" y="275" />
+              <mxPoint x="1197.5" y="275" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e16" value="Bot API / HTTPS" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="792.0" y="403" width="136" height="22" as="geometry" />
+        <mxCell id="labelc7" value="VK API / HTTPS" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=13;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1115.4" y="348" width="109.2" height="22" />
         </mxCell>
-        <mxCell id="e17" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="wk" target="vk">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="c8" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=open;endFill=0;exitX=0.5;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="web" target="db">
+          <mxGeometry as="geometry" relative="1">
             <Array as="points">
-              <mxPoint x="1080" y="350" />
-              <mxPoint x="990" y="350" />
+              <mxPoint x="355" y="730" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e18" value="VK API / HTTPS" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="1076.0" y="338" width="128" height="22" as="geometry" />
+        <mxCell id="labelc8" value="SQL / TCP" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=13;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="404.9" y="707" width="70.2" height="22" />
         </mxCell>
-        <mxCell id="e19" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="be" target="tg">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="c9" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=open;endFill=0;exitX=0.5;exitY=1;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="worker" target="db">
+          <mxGeometry as="geometry" relative="1">
             <Array as="points">
-              <mxPoint x="150" y="480" />
-              <mxPoint x="150" y="255" />
+              <mxPoint x="1065" y="730" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e20" value="ответ / HTTPS" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="165.0" y="304" width="120" height="22" as="geometry" />
+        <mxCell id="labelc9" value="SQL / TCP" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=13;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="939.9" y="707" width="70.2" height="22" />
         </mxCell>
-        <mxCell id="e21" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="be" target="vk">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="610" y="480" />
-              <mxPoint x="610" y="565" />
-              <mxPoint x="1330" y="565" />
-              <mxPoint x="1330" y="255" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="e22" value="ответ / HTTPS" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="1120.0" y="569" width="120" height="22" as="geometry" />
-        </mxCell>
-        <mxCell id="e23" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="be" target="db">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="370" y="710" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="e24" value="SQL: чтение и запись" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="327.0" y="659" width="176" height="22" as="geometry" />
-        </mxCell>
-        <mxCell id="e25" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#30465d;strokeWidth=1.5;endArrow=open;endFill=0;dashed=0;fontSize=14;fontFamily=DejaVu Sans;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="wk" target="db">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="1080" y="710" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="e26" value="SQL: задачи и история" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="1023.0" y="659" width="184" height="22" as="geometry" />
-        </mxCell>
-        <mxCell id="e27" value="Легенда: Person - участник; External System - внешняя система; Container - приложение или хранилище." style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=DejaVu Sans;fontSize=14;fontStyle=0;fontColor=#182433;" vertex="1" parent="1">
-          <mxGeometry x="80" y="843" width="1290" height="35" as="geometry" />
+        <mxCell id="leg" value="Синие элементы - контейнеры; серые - внешние платформы; рамка - граница системы." style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=14;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="80" y="797" width="1260" height="30" />
         </mxCell>
       </root>
     </mxGraphModel>
