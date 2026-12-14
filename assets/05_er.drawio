@@ -1,0 +1,205 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="05_er" id="p1">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1500" pageHeight="1050">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="ER: учетные записи, группы, права и настройки" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=19;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="20" y="8" width="1460" height="34" />
+        </mxCell>
+        <mxCell id="u" value="User&#10;PK id&#10;name&#10;consent_at / revoked_at" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=14;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="70" y="110" width="220" height="92" />
+        </mxCell>
+        <mxCell id="g" value="FamilyGroup&#10;PK id&#10;name&#10;FK owner_id" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=14;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="650" y="110" width="220" height="92" />
+        </mxCell>
+        <mxCell id="m" value="Membership&#10;PK id&#10;FK user_id&#10;FK group_id&#10;status" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=14;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="370" y="110" width="220" height="109" />
+        </mxCell>
+        <mxCell id="p" value="Policy&#10;PK id&#10;FK subject_id, group_id&#10;active, timezone, pause_until&#10;wait, reminders, interval" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=14;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="650" y="400" width="260" height="109" />
+        </mxCell>
+        <mxCell id="gr" value="Grant&#10;PK id&#10;FK policy_id, contact_id&#10;consent, permissions&#10;order, ack/close timeout" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=14;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1040" y="400" width="270" height="109" />
+        </mxCell>
+        <mxCell id="ch" value="ChannelAccount&#10;PK id&#10;FK user_id&#10;provider, external_id&#10;status" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=14;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="70" y="400" width="240" height="109" />
+        </mxCell>
+        <mxCell id="code" value="AccessCode&#10;PK id&#10;FK user_id&#10;purpose, hash, expires&#10;used_at" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=14;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="70" y="720" width="240" height="109" />
+        </mxCell>
+        <mxCell id="sess" value="WebSession&#10;PK id&#10;FK user_id&#10;token_hash, expires" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=14;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="370" y="720" width="240" height="92" />
+        </mxCell>
+        <mxCell id="sch" value="Schedule&#10;PK id&#10;FK policy_id&#10;weekday, local_time" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=14;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="650" y="720" width="260" height="92" />
+        </mxCell>
+        <mxCell id="rule" value="Rule&#10;PK id&#10;FK policy_id&#10;type, N, K, T, state&#10;recipient refs" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=14;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;rounded=0;align=left;verticalAlign=top;spacingLeft=8;spacingTop=7;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1040" y="720" width="270" height="109" />
+        </mxCell>
+        <mxCell id="c1" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=none;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="u" target="m">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cardc2" value="1" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="292" y="134.0" width="40" height="20" />
+        </mxCell>
+        <mxCell id="cardc3" value="0..*" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="328" y="142.5" width="40" height="20" />
+        </mxCell>
+        <mxCell id="c4" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=none;endFill=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="g" target="m">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cardc5" value="1" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="608" y="134.0" width="40" height="20" />
+        </mxCell>
+        <mxCell id="cardc6" value="0..*" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="592" y="142.5" width="40" height="20" />
+        </mxCell>
+        <mxCell id="c7" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=none;endFill=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="g" target="p">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cardc8" value="1" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="762.0" y="204" width="40" height="20" />
+        </mxCell>
+        <mxCell id="cardc9" value="0..*" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="782.0" y="378" width="40" height="20" />
+        </mxCell>
+        <mxCell id="c10" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=none;endFill=0;exitX=0.75;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="u" target="p">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="235" y="310" />
+              <mxPoint x="590" y="310" />
+              <mxPoint x="590" y="463" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cardc11" value="1" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="237.0" y="204" width="40" height="20" />
+        </mxCell>
+        <mxCell id="cardc12" value="0..*" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="608" y="432.5" width="40" height="20" />
+        </mxCell>
+        <mxCell id="c13" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=none;endFill=0;exitX=0.25;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="u" target="ch">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="125" y="285" />
+              <mxPoint x="190" y="285" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cardc14" value="1" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="127.0" y="204" width="40" height="20" />
+        </mxCell>
+        <mxCell id="cardc15" value="0..*" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="192.0" y="378" width="40" height="20" />
+        </mxCell>
+        <mxCell id="c16" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=none;endFill=0;exitX=0;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="u" target="code">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="35" y="156" />
+              <mxPoint x="35" y="775" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cardc17" value="1" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="28" y="134.0" width="40" height="20" />
+        </mxCell>
+        <mxCell id="cardc18" value="0..*" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="28" y="752.5" width="40" height="20" />
+        </mxCell>
+        <mxCell id="c19" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=none;endFill=0;exitX=1;exitY=0.8;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="u" target="sess">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="335" y="183" />
+              <mxPoint x="335" y="665" />
+              <mxPoint x="490" y="665" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cardc20" value="1" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="292" y="161.60000000000002" width="40" height="20" />
+        </mxCell>
+        <mxCell id="cardc21" value="0..*" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="492.0" y="698" width="40" height="20" />
+        </mxCell>
+        <mxCell id="c22" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=none;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="p" target="gr">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cardc23" value="1" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="912" y="432.5" width="40" height="20" />
+        </mxCell>
+        <mxCell id="cardc24" value="0..*" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="998" y="432.5" width="40" height="20" />
+        </mxCell>
+        <mxCell id="c25" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=none;endFill=0;exitX=0.25;exitY=0;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="u" target="gr">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="125" y="65" />
+              <mxPoint x="1175" y="65" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cardc26" value="1" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="127.0" y="88" width="40" height="20" />
+        </mxCell>
+        <mxCell id="cardc27" value="0..*" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1177.0" y="378" width="40" height="20" />
+        </mxCell>
+        <mxCell id="c28" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=none;endFill=0;exitX=0.75;exitY=0;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="u" target="g">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="235" y="85" />
+              <mxPoint x="760" y="85" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cardc29" value="1" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="237.0" y="88" width="40" height="20" />
+        </mxCell>
+        <mxCell id="cardc30" value="0..*" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="762.0" y="88" width="40" height="20" />
+        </mxCell>
+        <mxCell id="c31" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=none;endFill=0;exitX=0.25;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="p" target="sch">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="715" y="655" />
+              <mxPoint x="780" y="655" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cardc32" value="1" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="717.0" y="511" width="40" height="20" />
+        </mxCell>
+        <mxCell id="cardc33" value="0..*" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="782.0" y="698" width="40" height="20" />
+        </mxCell>
+        <mxCell id="c34" value="" style="edgeStyle=none;rounded=0;html=0;fontFamily=DejaVu Sans;fontSize=14;strokeColor=#26394b;strokeWidth=1.5;endArrow=none;endFill=0;exitX=0.75;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="p" target="rule">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="845" y="625" />
+              <mxPoint x="1175" y="625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cardc35" value="1" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="847.0" y="511" width="40" height="20" />
+        </mxCell>
+        <mxCell id="cardc36" value="0..*" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=12;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1177.0" y="698" width="40" height="20" />
+        </mxCell>
+        <mxCell id="legend" value="PK - первичный ключ; FK - внешний ключ&#10;Кратности указаны у концов связи" style="html=0;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=14;fontColor=#172533;strokeColor=#26394b;strokeWidth=1.5;fillColor=#ffffff;text;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1000" y="940" width="420" height="48" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
